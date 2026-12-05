@@ -5,8 +5,16 @@ public class FizzBuzz {
         return number % 3 == 0;
     }
 
+    // ===== เงื่อนไขข้อ 2 (Buzz): ผลคูณของ 5 =====
+    public boolean isBuzz(int number) {
+        return number % 5 == 0;
+    }
+
     public String convert(int number) {
-        if (isFizz(number)) return "Fizz";
+        if (isFizz(number))
+            return "Fizz";
+        if (isBuzz(number))
+            return "Buzz";
         return String.valueOf(number);
     }
 

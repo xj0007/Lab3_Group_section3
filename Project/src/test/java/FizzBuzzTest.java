@@ -20,4 +20,18 @@ class FizzBuzzTest {
         assertEquals("2", fb.convert(2));
         assertEquals("98", fb.convert(98));
     }
+    // ===== เงื่อนไขข้อ 2 (Buzz) =====
+    @Test
+    void multipleOf5_returnsBuzz() {
+        assertEquals("Buzz", fb.convert(5));
+        assertEquals("Buzz", fb.convert(10));
+        assertEquals("Buzz", fb.convert(100));
+    }
+
+    @Test
+    void notMultipleOf5_returnsNumber() {
+        assertEquals("1", fb.convert(1));
+        assertEquals("2", fb.convert(2));
+        assertEquals("98", fb.convert(98));
+    }
 }
