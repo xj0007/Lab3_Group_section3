@@ -11,11 +11,18 @@ public class FizzBuzz {
     }
 
     public String convert(int number) {
+        if (isFizzBuzz(number))
+            return "FizzBuzz";
         if (isFizz(number))
             return "Fizz";
         if (isBuzz(number))
             return "Buzz";
         return String.valueOf(number);
+    }
+
+        // ===== เงื่อนไขข้อ 3 (FizzBuzz): ผลคูณของทั้ง 3 และ 5 =====
+    public boolean isFizzBuzz(int number) {
+        return isFizz(number) && isBuzz(number);
     }
 
     public static void main(String[] args) {

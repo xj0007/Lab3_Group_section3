@@ -34,4 +34,11 @@ class FizzBuzzTest {
         assertEquals("2", fb.convert(2));
         assertEquals("98", fb.convert(98));
     }
+     // ===== เงื่อนไขข้อ 3 (FizzBuzz) =====
+    @Test
+    void multipleOf3And5_returnsFizzBuzz() {
+        assertEquals("FizzBuzz", fb.convert(15));
+        assertEquals("FizzBuzz", fb.convert(30));
+        assertEquals("FizzBuzz", fb.convert(90));
+    }
 }
