@@ -22,17 +22,18 @@
 
 | ชื่อ - นามสกุล | รหัสนักศึกษา | Branch | หน้าที่ |
 |---|---|---|---|
-| 673380571-1 นางสาว กมลพร เกตุแก้ว  |
-| 673380605-0 นางสาว สรนันท์ บุสดี  |
-| 673380574-5 นายจิรภัทร สีสาร  |
+| นายจิรภัทร สีสาร | 673380574-5 | `Jirapat_5745` | เงื่อนไขข้อ 1: Fizz + test |
+| นางสาวสรนันท์ บุสดี | 673380605-0 | `Soranan_6050` | เงื่อนไขข้อ 2: Buzz + test |
+| นางสาวกมลพร เกตุแก้ว | 673380571-1 | `Kamolpon_5711` | เงื่อนไขข้อ 3: FizzBuzz + test |
 
 ## โครงสร้าง Repository
 
 ```
 .
 ├── README.md
+├── About_Author.md          # ข้อมูลผู้เขียน (แต่ละคนสร้างบน branch ของตัวเอง)
 ├── AboutMyTeam/
-│   └── TeamWorkflow.md      # รายละเอียดสมาชิกและวิธีทำงานร่วมกันของทีม
+│   └── TeamWorkFlow.md      # รายละเอียดสมาชิกและวิธีทำงานร่วมกันของทีม
 └── Project/                 # Source code และ test ของทีม
     ├── pom.xml
     └── src/
@@ -47,9 +48,11 @@
 ```bash
 cd Project
 mvn test          # รัน Unit test ทั้งหมด
-mvn compile exec:java -Dexec.mainClass=FizzBuzz   # พิมพ์ผล 1-100
+mvn compile exec:java   # พิมพ์ผล 1-100
 ```
 
 ## วิธีทำงานร่วมกัน
 
-ดูรายละเอียดได้ที่ [AboutMyTeam/TeamWorkflow.md](AboutMyTeam/TeamWorkflow.md)
+แต่ละคนทำงานบน branch ของตัวเองแบบ TDD แล้วเปิด Pull Request เข้า `Development` เมื่อรวมงานครบและ test ผ่านทั้งหมดจึง merge เข้า `main`
+
+ดูรายละเอียดได้ที่ [AboutMyTeam/TeamWorkFlow.md](AboutMyTeam/TeamWorkFlow.md)
